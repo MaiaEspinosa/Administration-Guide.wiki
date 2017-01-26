@@ -14,6 +14,12 @@
 * Logic processing
 * Enterprise back office systems and ERPs
 
+## **Platform overview**
+
+The Platform is a comprehensive enterprise mobility solution comprised of a mobile application development platform and an integrated middleware server.
+
+![]()
+
 ## **Mobile Applications Development Platform**
 
 With its flexible integrated development environment, or IDE, the DSI Platform allows you to develop high impact, database-driven application that can run on a variety of mobile devices.
@@ -50,3 +56,33 @@ The heart of the DSI Platform is the DSI _Application Server_ which serves two p
 The DSI Platform main user interface in web-based and better known as the DSI _Platform Manager_. User interaction is conducted through a supported web browser and no deployment of software is required for Platform administration and development.
 
 Mobile device and users, on the other hand, utilize the DSI _Mobile Client™_ as the user interface. There are many types of _Mobile Client™_ including _Mobile Client™_ PC, iOS, Android, _Device Mobile Client™_, _Mobile Client™ Web_ and the use of a Telnet emulator to access _Mobile Client™_ via Telnet. Windows Phone and HTML5 will be available in a future.
+
+## **Architecture**
+
+### Element of the architecture:
+* The first element is the **_Enterprise Tier_**.  This is the place in the enterprise where the ERP or back office systems and other databases reside.
+
+* The second element is the **_Middleware Tier_**.  This is where the primary elements of the DSI Platform reside. The Platform components at the Middleware Tier are the heart and soul of the solution.
+
+* The **_Device Tier_** is the third element of the architecture.  This tier includes any device that requires access to a business process or operational transaction.
+
+### **Enterprise Tier**
+
+Is the place in the enterprise where the ERP or back office system and other databases reside. The Platform includes components for access to industry standard database platforms.  In addition, DSI maintains standard interfaces to a large combination of back office systems, including those from _Oracle_ (JDE EnterpriseOne, JDE World, EBS), _SAP_, _Lawson_ (Movex, M3), and _Infor_ (BPCS).
+
+Supported databases include _Oracle_, _Microsoft SQL_, _DB2_ and other _OLE_ compliant databases.
+
+Additionally, the DSI Platform supports standard _SOAP_ and Rest Web Services integration.
+
+### **Middleware Tier**
+
+This is where the primary elements of the Platform reside.   
+The Platform allows for development and deployment of business processes and operational transactions on a mobile device.  The Platform components at the Middleware Tier are the heart and soul of the solution. The Platform provides access to the Enterprise Tier when needed and also manages device connectivity requests from the Device Tier.
+
+### **Device Tier**
+
+This tier includes any device that requires access to a business process or operational transaction. Devices include smartphones running _iOS_, _Android_ or _Windows Phone_ as well as tablet. Additionally, ruggedized handheld or truck mounted computers are also supported.  Devices could include voice or _RFID_ technology.  Label printers could also be included.
+
+These devices are typically deployed within the four walls of an organization’s operations and are normally connected to the enterprise network via hard wired or wireless infrastructure. These could be accessing the enterprise network from anywhere with WWAN (cellular data) connectivity.
+
+It should be noted that devices are able to run Off-Network applications without an active connection. Applications can be specifically designed to run in an Off-Network state.
