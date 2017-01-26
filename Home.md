@@ -1,6 +1,6 @@
 # **DSI Administrator Guide**
 
-## Introduction
+### Introduction
 * Platform overview
 * pre-installation
 * Installation & configuration
@@ -8,7 +8,7 @@
 * Administrations duties
 * Platform and performance troubleshooting
 
-## Prerequisite Knowledge
+### Prerequisite Knowledge
 * TCPIP networking
 * Database and SQL operations
 * Logic processing
@@ -24,16 +24,16 @@ With these applications, workers can connect to the server to bring down a set o
 
 The system tracks changes from host data to Platform data repository and finally to individual device databases. Smart replication tracks only relevant records to eliminate unnecessary traffic.
 
-# **On-Network applications**
+## **On-Network applications**
 
 On-Network applications are designed to operate while the device is in a connected state, meaning it uses data form the enterprise or back office data souces. these are primarily used in manufacturing and distribution environments where network connectivity is not an issue.
 
-# **Off-Network Applications**
+## **Off-Network Applications**
 
 Off-Network applications are design to operate while the device is not in a connected state.
 these applications use data that is replicated locally to the device via DSI _Platform Replication_. Off-Network applications are primarily used in field environments, for example, proof of delivery or field inventory.
 
-# **Integrated middleware server**
+## **Integrated middleware server**
 
 We consider the DSI _Application Server_ the information bridge between mobile devices and enterprise or back office systems. It streamlines common business processes by allowing end users to complete transactions at the point of activity. The system contains components that operate at all three layers of the client server computing model.
 
@@ -45,7 +45,7 @@ The heart of the DSI Platform is the DSI _Application Server_ which serves two p
 
 * Secondarily, the _Application Server_ acts as a client to the ERP or back office system to the Platform is interfacing whit. Information is collected by the mobile device(_Mobile Client™_) and is sent directly to the DSI _Application Server_. This is known as a device request. The DSI _Application Server_ interprets the device request, logs it, formats it and passes it to the ERP or back office system for processing.
 
-# **User Interfaces**
+## **User Interfaces**
 
 The DSI Platform main user interface in web-based and better known as the DSI _Platform Manager_. User interaction is conducted through a supported web browser and no deployment of software is required for Platform administration and development.
 
