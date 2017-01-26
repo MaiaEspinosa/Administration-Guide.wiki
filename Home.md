@@ -18,7 +18,7 @@
 
 The Platform is a comprehensive enterprise mobility solution comprised of a mobile application development platform and an integrated middleware server.
 
-<center><imgsrc="https://github.com/MaiaEspinosa/Administration-Guide/blob/8f0c4cfe1ff362f3ad8bb25677454e8dbf8d5fa1/platover.png" width="650" height="350"/></center>
+![platover](https://github.com/MaiaEspinosa/Administration-Guide/blob/8f0c4cfe1ff362f3ad8bb25677454e8dbf8d5fa1/platover.png)
 
 ## **Mobile Applications Development Platform**
 
