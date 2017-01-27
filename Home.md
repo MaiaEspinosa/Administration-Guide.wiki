@@ -66,7 +66,7 @@ Mobile device and users, on the other hand, utilize the DSI _Mobile Client™_ a
 
 * The **_Device Tier_** is the third element of the architecture.  This tier includes any device that requires access to a business process or operational transaction.
 
-![Architecture]:https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/howitworksarchitecture.png
+![Architecture](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/howitworksarchitecture.png)
 
 ### **Enterprise Tier**
 
