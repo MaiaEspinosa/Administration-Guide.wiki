@@ -66,6 +66,8 @@ Mobile device and users, on the other hand, utilize the DSI _Mobile Client™_ a
 
 * The **_Device Tier_** is the third element of the architecture.  This tier includes any device that requires access to a business process or operational transaction.
 
+![Architecture]:https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/howitworksarchitecture.png
+
 ### **Enterprise Tier**
 
 Is the place in the enterprise where the ERP or back office system and other databases reside. The Platform includes components for access to industry standard database platforms.  In addition, DSI maintains standard interfaces to a large combination of back office systems, including those from _Oracle_ (JDE EnterpriseOne, JDE World, EBS), _SAP_, _Lawson_ (Movex, M3), and _Infor_ (BPCS).
