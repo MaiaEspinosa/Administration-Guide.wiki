@@ -18,7 +18,7 @@
 
 The Platform is a comprehensive enterprise mobility solution comprised of a mobile application development platform and an integrated middleware server.
 
-![platover](https://github.com/MaiaEspinosa/Administration-Guide/blob/8f0c4cfe1ff362f3ad8bb25677454e8dbf8d5fa1/platover.png)
+<img src="https://github.com/MaiaEspinosa/Administration-Guide/blob/8f0c4cfe1ff362f3ad8bb25677454e8dbf8d5fa1/platover.png">
 
 ## **Mobile Applications Development Platform**
 
@@ -66,7 +66,7 @@ Mobile device and users, on the other hand, utilize the DSI _Mobile Client™_ a
 
 * The **_Device Tier_** is the third element of the architecture.  This tier includes any device that requires access to a business process or operational transaction.
 
-![Architecture](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/howitworksarchitecture.png)
+<img src="https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/howitworksarchitecture.png">
 
 ### **Enterprise Tier**
 
@@ -76,14 +76,14 @@ Supported databases include _Oracle_, _Microsoft SQL_, _DB2_ and other _OLE_ com
 
 Additionally, the DSI Platform supports standard _SOAP_ and Rest Web Services integration.
 
-![EntTire](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/enterpricetier.png)
+<img src="https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/enterpricetier.png">
 
 ### **Middleware Tier**
 
 This is where the primary elements of the Platform reside.   
 The Platform allows for development and deployment of business processes and operational transactions on a mobile device.  The Platform components at the Middleware Tier are the heart and soul of the solution. The Platform provides access to the Enterprise Tier when needed and also manages device connectivity requests from the Device Tier.
 
-![MiddTier](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/middlewaretier.png)
+<img src="https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/middlewaretier.png">
 
 ### **Device Tier**
 
@@ -93,4 +93,4 @@ These devices are typically deployed within the four walls of an organization’
 
 It should be noted that devices are able to run Off-Network applications without an active connection. Applications can be specifically designed to run in an Off-Network state.
 
-![Devicetier](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/devicetier.png)
+<img src="https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/devicetier.png">
