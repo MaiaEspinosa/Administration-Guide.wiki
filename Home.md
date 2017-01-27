@@ -76,10 +76,14 @@ Supported databases include _Oracle_, _Microsoft SQL_, _DB2_ and other _OLE_ com
 
 Additionally, the DSI Platform supports standard _SOAP_ and Rest Web Services integration.
 
+![EntTire](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/enterpricetier.png)
+
 ### **Middleware Tier**
 
 This is where the primary elements of the Platform reside.   
 The Platform allows for development and deployment of business processes and operational transactions on a mobile device.  The Platform components at the Middleware Tier are the heart and soul of the solution. The Platform provides access to the Enterprise Tier when needed and also manages device connectivity requests from the Device Tier.
+
+![MiddTier](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/middlewaretier.png)
 
 ### **Device Tier**
 
@@ -88,3 +92,5 @@ This tier includes any device that requires access to a business process or oper
 These devices are typically deployed within the four walls of an organization’s operations and are normally connected to the enterprise network via hard wired or wireless infrastructure. These could be accessing the enterprise network from anywhere with WWAN (cellular data) connectivity.
 
 It should be noted that devices are able to run Off-Network applications without an active connection. Applications can be specifically designed to run in an Off-Network state.
+
+![Devicetier](https://github.com/MaiaEspinosa/Administration-Guide/blob/imagenes/devicetier.png)
